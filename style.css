@@ -1,0 +1,95 @@
+/*
+Theme Name: Building
+Theme URI: https://example.com/building
+Author: Digital Dev
+Author URI: https://example.com
+Description: Современная стартовая тема для строительной компании.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: building
+Tags: construction, real-estate, business, custom-colors, custom-menu, featured-images, starter-content
+*/
+
+:root {
+    /* Основные цвета */
+    --primary: #1B4D3E;      /* Глубокий изумрудный - стабильность, рост, экология */
+    --primary-light: #2C6E5C; /* Светлый изумрудный */
+    --primary-dark: #0F3328;   /* Темный изумрудный */
+    
+    /* Акцентные цвета */
+    --accent: #D4A373;        /* Теплый песочный - натуральность, уют */
+    --accent-light: #E9C9A9;   /* Светлый песочный */
+    --accent-dark: #B5835A;    /* Темный песочный */
+    
+    /* Нейтральные цвета */
+    --gray-100: #F8F9FA;      /* Светлый фон */
+    --gray-200: #E9ECEF;      /* Границы */
+    --gray-300: #DEE2E6;      /* Разделители */
+    --gray-600: #6C757D;      /* Второстепенный текст */
+    --gray-900: #212529;      /* Основной текст */
+    
+    /* Системные цвета */
+    --success: #28A745;       /* Зеленый - сдано */
+    --warning: #FFC107;       /* Желтый - строится */
+    --danger: #DC3545;        /* Красный - проблемы */
+    --info: #17A2B8;          /* Голубой - инфо */
+
+    /* Typography */
+    --font-main: 'Montserrat', sans-serif;
+    --font-heading: 'Montserrat', sans-serif;
+}
+
+/* Base Styles */
+body {
+    font-family: var(--font-main);
+    color: var(--gray-900);
+    line-height: 1.6;
+    margin: 0;
+    background-color: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-light);
+}
+
+.btn-accent {
+    background-color: var(--accent);
+    color: var(--primary-dark);
+}
+
+.btn-accent:hover {
+    background-color: var(--accent-light);
+}
