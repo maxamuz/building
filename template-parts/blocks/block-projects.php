@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Template part for displaying the Current Projects block
  */
@@ -48,7 +49,7 @@
             <!-- Project Card 2 -->
             <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
                 <div class="project-thumb">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/project-2.webp" alt="Project 2">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/project-2.jpg" alt="Project 2">
                     <span class="project-status ready">Сдан</span>
                 </div>
                 <div class="project-info">
@@ -77,7 +78,7 @@
             <!-- Project Card 3 -->
             <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
                 <div class="project-thumb">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/project-3.jpg" alt="Project 3">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/project-3.webp" alt="Project 3">
                     <span class="project-status building">Строится</span>
                 </div>
                 <div class="project-info">

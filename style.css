@@ -12,84 +12,208 @@ Tags: construction, real-estate, business, custom-colors, custom-menu, featured-
 */
 
 :root {
-    /* Основные цвета */
-    --primary: #1B4D3E;      /* Глубокий изумрудный - стабильность, рост, экология */
-    --primary-light: #2C6E5C; /* Светлый изумрудный */
-    --primary-dark: #0F3328;   /* Темный изумрудный */
-    
-    /* Акцентные цвета */
-    --accent: #D4A373;        /* Теплый песочный - натуральность, уют */
-    --accent-light: #E9C9A9;   /* Светлый песочный */
-    --accent-dark: #B5835A;    /* Темный песочный */
-    
-    /* Нейтральные цвета */
-    --gray-100: #F8F9FA;      /* Светлый фон */
-    --gray-200: #E9ECEF;      /* Границы */
-    --gray-300: #DEE2E6;      /* Разделители */
-    --gray-600: #6C757D;      /* Второстепенный текст */
-    --gray-900: #212529;      /* Основной текст */
-    
-    /* Системные цвета */
-    --success: #28A745;       /* Зеленый - сдано */
-    --warning: #FFC107;       /* Желтый - строится */
-    --danger: #DC3545;        /* Красный - проблемы */
-    --info: #17A2B8;          /* Голубой - инфо */
+  /* Основные цвета */
+  --primary: #1b4d3e; /* Глубокий изумрудный - стабильность, рост, экология */
+  --primary-light: #2c6e5c; /* Светлый изумрудный */
+  --primary-dark: #0f3328; /* Темный изумрудный */
 
-    /* Typography */
-    --font-main: 'Montserrat', sans-serif;
-    --font-heading: 'Montserrat', sans-serif;
+  /* Акцентные цвета */
+  --accent: #d4a373; /* Теплый песочный - натуральность, уют */
+  --accent-light: #e9c9a9; /* Светлый песочный */
+  --accent-dark: #b5835a; /* Темный песочный */
+
+  /* Нейтральные цвета */
+  --gray-100: #f8f9fa; /* Светлый фон */
+  --gray-200: #e9ecef; /* Границы */
+  --gray-300: #dee2e6; /* Разделители */
+  --gray-600: #6c757d; /* Второстепенный текст */
+  --gray-900: #212529; /* Основной текст */
+
+  /* Системные цвета */
+  --success: #28a745; /* Зеленый - сдано */
+  --warning: #ffc107; /* Желтый - строится */
+  --danger: #dc3545; /* Красный - проблемы */
+  --info: #17a2b8; /* Голубой - инфо */
+
+  /* Typography */
+  --font-main: "Montserrat", sans-serif;
+  --font-heading: "Montserrat", sans-serif;
 }
 
 /* Base Styles */
 body {
-    font-family: var(--font-main);
-    color: var(--gray-900);
-    line-height: 1.6;
-    margin: 0;
-    background-color: #fff;
+  font-family: var(--font-main);
+  color: var(--gray-900);
+  line-height: 1.6;
+  margin: 0;
+  background-color: #fff;
 }
 
-h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-heading);
-    color: var(--primary-dark);
-    font-weight: 700;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--primary-dark);
+  font-weight: 700;
 }
 
 .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
 }
 
 section {
-    padding: 80px 0;
+  padding: 80px 0;
 }
 
 .btn {
-    display: inline-block;
-    padding: 12px 30px;
-    border-radius: 4px;
-    text-decoration: none;
-    font-weight: 600;
-    transition: all 0.3s ease;
-    cursor: pointer;
-    border: none;
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
 }
 
 .btn-primary {
-    background-color: var(--primary);
-    color: #fff;
+  background-color: var(--primary);
+  color: #fff;
 }
 
 .btn-primary:hover {
-    background-color: var(--primary-light);
+  background-color: var(--primary-light);
 }
 
 .btn-accent {
-    background-color: var(--accent);
-    color: var(--primary-dark);
+  background-color: var(--accent);
+  color: var(--primary-dark);
 }
 
 .btn-accent:hover {
-    background-color: var(--accent-light);
+  background-color: var(--accent-light);
+}
+
+/* Header & Logo */
+.site-header {
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.site-branding {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.custom-logo-link img {
+  max-width: 50px;
+  height: auto;
+  display: block;
+}
+
+.site-title {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.site-title a {
+  text-decoration: none;
+  color: var(--primary-dark);
+}
+
+.site-description {
+  font-size: 0.85rem;
+  color: var(--gray-600);
+  margin: 0;
+}
+
+/* Screen reader only */
+.screen-reader-text {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  word-wrap: normal !important;
+}
+
+.screen-reader-text:focus {
+  background-color: #f1f1f1;
+  border-radius: 3px;
+  box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6);
+  clip: auto !important;
+  clip-path: none;
+  color: #21759b;
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  height: auto;
+  left: 5px;
+  line-height: normal;
+  padding: 15px 23px 14px;
+  text-decoration: none;
+  top: 5px;
+  width: auto;
+  z-index: 100000;
+}
+
+/* Navigation */
+.main-navigation ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+}
+
+.main-navigation a {
+  text-decoration: none;
+  color: var(--gray-900);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.main-navigation a:hover {
+  color: var(--primary);
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.header-contact {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-phone {
+  text-decoration: none;
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+.btn-sm {
+  padding: 8px 20px;
+  font-size: 0.9rem;
 }

@@ -25,7 +25,11 @@
 					<p class="site-title"><a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><?php bloginfo( 'name' ); ?></a></p>
 					<?php
 				endif;
-				?>
+				$building_description = get_bloginfo( 'description', 'display' );
+				if ( $building_description || is_customize_preview() ) :
+					?>
+					<p class="site-description"><?php echo $building_description; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></p>
+				<?php endif; ?>
 			</div>
 
 			<nav id="site-navigation" class="main-navigation">
