@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Template part for displaying the About Section block
  */
@@ -9,7 +10,7 @@
             <div class="about-content" data-aos="fade-right">
                 <h2 class="section-title">О компании</h2>
                 <p class="lead">Строительная компания "Building" — ваш надежный партнер в создании будущего.</p>
-                
+
                 <div class="about-timeline">
                     <div class="timeline-item">
                         <span class="year">2009</span>
@@ -40,13 +41,13 @@
                     </div>
                 </div>
             </div>
-            
+
             <div class="about-visual" data-aos="fade-left">
                 <div class="about-img-stack">
                     <img src="<?php echo get_template_directory_uri(); ?>/assets/img/about-1.jpg" alt="About Image 1" class="about-img-1">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/about-2.jpg" alt="About Image 2" class="about-img-2">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/about-1.png" alt="About Image 2" class="about-img-2">
                 </div>
-                
+
                 <div class="partners-block mt-4">
                     <h3>Наши партнеры:</h3>
                     <div class="partners-logos flex flex-wrap">
